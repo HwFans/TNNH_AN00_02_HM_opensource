@@ -1,0 +1,5 @@
+&iocache {
+        compatible = "huawei,iocache";
+        iocache_is_open = <1>;
+        status = "okay";
+};
